@@ -1,0 +1,14 @@
+{
+  "name": "c-graph-route-inspector",
+  "title": "C Graph Route Inspector",
+  "niche": "weighted shortest-path inspection for small logistics graphs",
+  "target_user": "systems students and route planners",
+  "primary_skill": "C algorithms and data structures",
+  "secondary_skills": "graphs, complexity analysis, CLI design",
+  "stack": "C, Make, CSV",
+  "kind": "lang",
+  "workflow": "Load a weighted graph and print the cheapest route with visited nodes.",
+  "expected_output": "Route, cost, and complexity note.",
+  "logic": "graph",
+  "language": "C"
+}
